@@ -1,0 +1,139 @@
+/* Layout Component Styles - Black & Orange Theme */
+.layout {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 50%, #1a1a1a 100%);
+}
+
+.main-content {
+    flex: 1;
+    width: 100%;
+    min-height: calc(100vh - 140px); /* Account for navbar and footer */
+    padding-top: 0;
+    margin-top: 0;
+}
+
+/* Coming Soon Page Styles */
+.coming-soon {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 70vh;
+    text-align: center;
+    padding: 2rem;
+    background: linear-gradient(135deg, #2d2d2d 0%, #1a1a1a 100%);
+    margin: 2rem auto;
+    max-width: 600px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    border: 2px solid #ff6600;
+}
+
+.coming-soon h2 {
+    font-size: 2.5rem;
+    color: white;
+    margin-bottom: 1rem;
+    background: linear-gradient(45deg, #ff6600, #ff8533);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.coming-soon p {
+    font-size: 1.2rem;
+    color: #cccccc;
+    line-height: 1.6;
+    max-width: 400px;
+}
+
+/* 404 Not Found Page Styles */
+.not-found {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 70vh;
+    text-align: center;
+    padding: 2rem;
+    background: linear-gradient(135deg, #2d2d2d 0%, #1a1a1a 100%);
+    margin: 2rem auto;
+    max-width: 600px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    border: 2px solid #ff6600;
+}
+
+.not-found h2 {
+    font-size: 3rem;
+    color: #ff6600;
+    margin-bottom: 1rem;
+    font-weight: 700;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.not-found p {
+    font-size: 1.2rem;
+    color: #cccccc;
+    margin-bottom: 2rem;
+    line-height: 1.6;
+}
+
+.back-home {
+    display: inline-block;
+    padding: 12px 30px;
+    background: linear-gradient(45deg, #ff6600, #ff8533);
+    color: white;
+    text-decoration: none;
+    border-radius: 25px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(255, 102, 0, 0.4);
+}
+
+.back-home:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(255, 102, 0, 0.6);
+    background: linear-gradient(45deg, #ff5500, #ff7722);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .main-content {
+        min-height: calc(100vh - 120px);
+    }
+    
+    .coming-soon,
+    .not-found {
+        margin: 1rem;
+        padding: 1.5rem;
+    }
+    
+    .coming-soon h2,
+    .not-found h2 {
+        font-size: 2rem;
+    }
+    
+    .coming-soon p,
+    .not-found p {
+        font-size: 1rem;
+    }
+}
+
+/* Smooth page transitions */
+.main-content > * {
+    animation: fadeIn 0.3s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

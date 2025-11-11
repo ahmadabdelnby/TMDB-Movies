@@ -1,0 +1,67 @@
+/* Custom Bootstrap Modal Styling */
+.movie-modal .modal-dialog {
+  max-width: 900px;
+}
+
+.movie-modal .modal-content {
+  border: none;
+  border-radius: 15px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+}
+
+.modal-title-bootstrap {
+  font-size: 2rem;
+  font-weight: 700;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin: 0;
+}
+
+.modal-poster-img {
+  border-radius: 10px;
+  width: 100%;
+  height: auto;
+  max-height: 450px;
+  object-fit: cover;
+}
+
+/* Custom badge styling */
+.movie-modal .badge {
+  font-size: 0.85rem;
+  padding: 0.5rem 0.75rem;
+  border-radius: 20px;
+}
+
+/* Custom card styling for details */
+.movie-modal .card {
+  transition: all 0.3s ease;
+}
+
+.movie-modal .card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Modal animation enhancements */
+.movie-modal .modal.fade .modal-dialog {
+  transition: transform 0.4s ease-out;
+  transform: translate(0, -50px) scale(0.9);
+}
+
+.movie-modal .modal.show .modal-dialog {
+  transform: translate(0, 0) scale(1);
+}
+
+/* Custom close button */
+.movie-modal .btn-close {
+  filter: brightness(0) saturate(100%) invert(1);
+  background-size: 1.2rem;
+  
+}
+
+.btn-coloor{
+  color: black;
+}
+
